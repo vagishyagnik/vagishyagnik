@@ -10,7 +10,7 @@
 <a href="https://github.com/vagishyagnik/splitforce"><img src="./assets/card-splitforce.svg" width="50%" align="top" alt="SplitForce — Shared expense tracker. Java."></a><a href="https://github.com/vagishyagnik/LowLevelDesign"><img src="./assets/card-lowleveldesign.svg" width="50%" align="top" alt="LowLevelDesign — Low-level design problems. Java."></a>
 <a href="https://github.com/vagishyagnik/BattleShip"><img src="./assets/card-battleship.svg" width="50%" align="top" alt="BattleShip — Battleship game backend. Java."></a><a href="https://github.com/vagishyagnik/portfolio"><img src="./assets/card-portfolio.svg" width="50%" align="top" alt="Portfolio — Interactive personal site. CSS."></a>
 <img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack: Java, Spring Boot, Vert.x, Node.js, Python, PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, AWS, GCP, Docker, Kubernetes, Grafana.">
-<img src="./assets/experience.svg" width="100%" align="top" alt="Experience: Salesforce, Dice, Sprinklr, Microsoft, cult.fit, DTU.">
+<img src="./assets/experience.svg" width="100%" align="top" alt="Experience: Salesforce, Dice, Sprinklr, AiDash, cult.fit, DTU.">
 <img src="https://komarev.com/ghpvc/?username=vagishyagnik&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views counter" align="top"><br>
 <img src="./assets/footer.svg" width="100%" align="top" alt="Got a product that needs shipping? Connection closed.">
 </p>
