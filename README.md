@@ -1,49 +1,112 @@
-[![MasterHead](https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?alt=media&token=91c0c7b2-93c3-4029-b011-1a8703c5730d)](https://auth.geeksforgeeks.org/user/vagishyagnik)
-<h1 align="center">Hi 👋, I'm Vagish Yagnik</h1>
-<h3 align="center">Java Developer with an Eye for Detail: Crafting High-Quality, Scalable Solutions</h3>
-<img align="right" alt="Coding" width="150" src="https://media.tenor.com/soWJduUFlq8AAAAM/back-end-sushi.gif">
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vagishyagnik" alt="vagishyagnik" /></a> </p>
+<div align="center">
 
-- 🔭 I’m currently working on [Some System Design Problems](https://github.com/vagishyagnik/LowLevelDesign)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=6,11,20,24&text=Vagish%20Yagnik&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20%2B%20AI%20Engineer%20%C2%B7%20Distributed%20Backends%20%C2%B7%20Bangalore&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Vagish Yagnik: Full-stack and AI Engineer"/>
 
-- 🌱 I’m currently learning **to make resilient systems with Springboot**
+<a href="https://vagishyagnik.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Building+solid+products+since+2022;Services+behind+Agentforce+Content+Agent;Cross-cloud+auth+%C2%B7+identity+%C2%B7+provisioning;Java+%C2%B7+Spring+%C2%B7+Vert.x+%C2%B7+Node+%C2%B7+Python+%C2%B7+AWS;Boring+code.+Quiet+pagers." alt="Typing animation of Vagish's focus areas"/></a>
 
-- 💬 Ask me about **Java, Spring or Elasticsearch**
+<br>
 
-- 📫 How to reach me **vagishyagnik@gmail.com**
+<a href="https://vagishyagnik.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-5EEAD4?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/vagish-yagnik"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:vagishyagnik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.youtube.com/c/algods"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube, algods"/></a>
+<a href="https://www.leetcode.com/vagi"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
-- 📄 Know about my experiences [https://shorturl.at/flCP8](https://shorturl.at/flCP8)
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/vagish-yagnik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vagish-yagnik" height="30" width="40" /></a>
-<a href="https://instagram.com/vagishyagnik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vagishyagnik" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/algods" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="algods" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/vagi999" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="vagi999" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/vaginik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="vaginik" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/vaginik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="vaginik" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vagi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vagi" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/vagishyagnik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="vagishyagnik" height="30" width="40" /></a>
-</p>
+<br>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<img align="right" src="https://media.tenor.com/soWJduUFlq8AAAAM/back-end-sushi.gif" width="150" alt="Back-end sushi animation"/>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vagishyagnik&show_icons=true&locale=en&layout=compact" alt="vagishyagnik" /></p>
+### 👨‍💻 whoami
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vagishyagnik&" alt="vagishyagnik" /></p>
+```bash
+$ whoami
+vagish.yagnik
 
-<!--
-**vagishyagnik/vagishyagnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat role.txt
+Member of Technical Staff / SDE II @ Salesforce Marketing Cloud
 
-Here are some ideas to get you started:
+$ cat now.txt
+Services behind Agentforce Content Agent: cross-cloud auth between
+Salesforce Core and Studio Services, provisioning pipeline, identity headers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ cat before.txt
+Dice (Cleartrip, IDFC, MakeMyTrip) · Sprinklr · Microsoft & HealthKit interns
+
+$ cat education.txt
+B.Tech Computer Engineering · Delhi Technological University · 9.1 CGPA
+
+$ cat ask-me-about.txt
+Java · Spring · Elasticsearch · auth & security · system design
+```
+
+<br clear="right"/>
+
+### 📈 Impact
+
+| 🏢 400+ | ☁️ cut costs | ⏱️ uptime | 🔎 faster |
+|:---:|:---:|:---:|:---:|
+| enterprise clients on the Cleartrip B2B platform | cloud infra and Google Maps spend reduced | on mission-critical flight and expense services | Elasticsearch queries at Sprinklr |
+
+### 🧰 Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,py,ts,react,postgres,mongodb,mysql,redis,elasticsearch,kafka,aws,gcp,docker,kubernetes,grafana,prometheus,graphql,git&perline=10" alt="Java, Spring, Node.js, Python, TypeScript, React, PostgreSQL, MongoDB, MySQL, Redis, Elasticsearch, Kafka, AWS, GCP, Docker, Kubernetes, Grafana, Prometheus, GraphQL, Git"/>
+
+<sub>Also: Vert.x · gRPC · OAuth 2.0 · mTLS · JWT · OpenTelemetry · Helm · Stripe · Razorpay</sub>
+
+</div>
+
+### 🛣️ The route
+
+- **2026 – now** · MTS / SDE II, Salesforce Marketing Cloud: cross-cloud auth, identity and provisioning.
+- **2023 – 2026** · Senior Associate Backend Engineer, Dice: led backend for Cleartrip B2B (400+ enterprises), MakeMyTrip, IDFC (CBDC) and Yes Bank BBPS.
+- **2022 – 2023** · Software Engineer, Sprinklr: Elasticsearch 5→7 migration, Stripe integration, on-call.
+- **2021 – 2022** · SWE interns: Microsoft (OAuth, ~50% faster service onboarding) and HealthKit SDK.
+- **2018 – 2022** · B.Tech, Delhi Technological University.
+
+### 🚀 Projects
+
+| Repo | What it is | Stack |
+|---|---|---|
+| [**SplitForce**](https://github.com/vagishyagnik/splitforce) | Shared expense, trip and home tracker with multi-currency FX and Google OAuth. Runs on the AWS free tier. | Spring Boot · React · DynamoDB · Lambda |
+| [**LowLevelDesign**](https://github.com/vagishyagnik/LowLevelDesign) | Low-level design problems solved in code | Java |
+| [**BattleShip**](https://github.com/vagishyagnik/BattleShip) | Battleship game, backend-focused | Java |
+| [**Portfolio**](https://vagishyagnik.github.io/portfolio/) | Interactive personal site | HTML · CSS · JS |
+
+### 🏁 Off the clock
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-1738%20rating%20%C2%B7%20top%2011.5%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/vagi)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/vaginik)
+[![CodeChef](https://img.shields.io/badge/CodeChef-4%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/vagi999)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Gold%20%C2%B7%205%E2%98%85%20C%2B%2B-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/vaginik)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-119%20solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/vagishyagnik)
+
+</div>
+
+I taught DSA on YouTube ([algods](https://www.youtube.com/c/algods)), and these days it's badminton and long Royal Enfield rides.
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vagishyagnik&show_icons=true&theme=gotham&hide_border=true&bg_color=00000000"/><img src="https://github-readme-stats.vercel.app/api?username=vagishyagnik&show_icons=true&hide_border=true&bg_color=00000000" height="165" alt="GitHub stats"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vagishyagnik&layout=compact&theme=gotham&hide_border=true&bg_color=00000000"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vagishyagnik&layout=compact&hide_border=true&bg_color=00000000" height="165" alt="Top languages"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vagishyagnik&bg_color=00000000&color=5EEAD4&line=A78BFA&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=vagishyagnik&bg_color=00000000&color=0D9488&line=7C3AED&point=000000&area=true&hide_border=true&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="Contribution activity graph"/></picture>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vagishyagnik&theme=onedark&no-frame=true&row=7&column=7" alt="GitHub trophies"/></a>
+
+<br>
+
+**Open to full-stack + AI roles and hard problems.** Reply time: under 24h.
+
+<img src="https://komarev.com/ghpvc/?username=vagishyagnik&label=PROFILE%20VIEWS&color=5eead4&style=for-the-badge" alt="Profile views counter"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=6,11,20,24&section=footer" width="100%" alt=""/>
+
+</div>
