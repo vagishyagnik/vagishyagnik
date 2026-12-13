@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portfolio"><style>
+:root{--fg:#E6EDF3;--mut:#8B949E;--dim:#6E7681;--rule:#30363D;--card:#161B22;--a:#5EEAD4;--b:#60A5FA;--c:#818CF8;--d:#FB923C;--g:#3FB950}
+@media (prefers-color-scheme: light){:root{--fg:#1F2328;--mut:#59636E;--dim:#818B98;--rule:#D1D9E0;--card:#F6F8FA;--a:#0D9488;--b:#2563EB;--c:#4F46E5;--d:#EA580C;--g:#1A7F37}}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.4s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.rise{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .7s ease forwards}
+@keyframes fade{to{opacity:1}}
+.rot{opacity:0;animation:rot 12s linear infinite}
+@keyframes rot{0%{opacity:0}2%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion: reduce){.draw,.rise,.fade,.rot,.blink,.flow,.pulse,.float{animation:none}.draw{stroke-dashoffset:0}.rise,.fade{opacity:1}.rot{opacity:0}.rot.r1{opacity:1}}
+</style><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--a)"/><stop offset=".55" stop-color="var(--c)"/><stop offset="1" stop-color="var(--b)"/></linearGradient></defs><rect x="8" y="8" width="184" height="104" rx="14" fill="var(--card)" stroke="var(--rule)"/><rect x="8" y="8" width="184" height="4" rx="2" fill="var(--b)"/><g class="float"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 0c2.5 2.4 4 5.6 4 9s-1.5 6.6-4 9m0-18c-2.5 2.4-4 5.6-4 9s1.5 6.6 4 9M3 12h18" transform="translate(80 20) scale(1.7)" stroke="var(--b)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text class="m" x="100" y="80" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="2" fill="var(--fg)">PORTFOLIO</text><text class="m" x="100" y="98" text-anchor="middle" font-size="9.5" fill="var(--mut)">vagishyagnik.github.io</text></svg>

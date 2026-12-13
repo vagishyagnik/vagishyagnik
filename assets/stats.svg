@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1000 226" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stats: building since 2022, 400+ enterprises on the Cleartrip B2B platform, LeetCode contest rating 1738, Codeforces Expert, 9.1 CGPA at DTU with JEE rank 5,649, 146+ LeetCode medium problems solved."><style>
+:root{--fg:#E6EDF3;--mut:#8B949E;--dim:#6E7681;--rule:#30363D;--card:#161B22;--a:#5EEAD4;--b:#60A5FA;--c:#818CF8;--d:#FB923C;--g:#3FB950}
+@media (prefers-color-scheme: light){:root{--fg:#1F2328;--mut:#59636E;--dim:#818B98;--rule:#D1D9E0;--card:#F6F8FA;--a:#0D9488;--b:#2563EB;--c:#4F46E5;--d:#EA580C;--g:#1A7F37}}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.4s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.rise{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .7s ease forwards}
+@keyframes fade{to{opacity:1}}
+.rot{opacity:0;animation:rot 12s linear infinite}
+@keyframes rot{0%{opacity:0}2%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion: reduce){.draw,.rise,.fade,.rot,.blink,.flow,.pulse,.float{animation:none}.draw{stroke-dashoffset:0}.rise,.fade{opacity:1}.rot{opacity:0}.rot.r1{opacity:1}}
+</style><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--a)"/><stop offset=".55" stop-color="var(--c)"/><stop offset="1" stop-color="var(--b)"/></linearGradient></defs><g class="rise" style="animation-delay:0.00s"><rect x="48" y="8" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="70" y="64" font-size="44" font-weight="800" fill="var(--a)">4+</text><text class="m" x="70" y="88" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">YEARS BUILDING SINCE 2022</text></g><g class="rise" style="animation-delay:0.10s"><rect x="354" y="8" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="376" y="64" font-size="44" font-weight="800" fill="var(--b)">400+</text><text class="m" x="376" y="88" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">ENTERPRISES ON CLEARTRIP B2B</text></g><g class="rise" style="animation-delay:0.20s"><rect x="660" y="8" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="682" y="64" font-size="44" font-weight="800" fill="var(--c)">1738</text><text class="m" x="682" y="88" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">LEETCODE CONTEST RATING</text></g><g class="rise" style="animation-delay:0.30s"><rect x="48" y="116" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="70" y="172" font-size="44" font-weight="800" fill="var(--d)">Expert</text><text class="m" x="70" y="196" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">CODEFORCES</text></g><g class="rise" style="animation-delay:0.40s"><rect x="354" y="116" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="376" y="172" font-size="44" font-weight="800" fill="var(--g)">9.1</text><text class="m" x="376" y="196" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">CGPA · DTU · JEE AIR 5,649</text></g><g class="rise" style="animation-delay:0.50s"><rect x="660" y="116" width="292" height="94" rx="12" fill="var(--card)" stroke="var(--rule)"/><text class="s" x="682" y="172" font-size="44" font-weight="800" fill="var(--a)">146+</text><text class="m" x="682" y="196" font-size="10.5" letter-spacing="1.5" fill="var(--mut)">LEETCODE MEDIUMS SOLVED</text></g></svg>
